@@ -1,0 +1,68 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.7, pytest-9.0.2, pluggy-1.6.0
+rootdir: d:\PERAAIA
+configfile: pytest.ini
+plugins: anyio-4.12.1
+collected 170 items
+
+tests\test_answerer.py ....                                              [  2%]
+tests\test_api_auth.py ...........                                       [  8%]
+tests\test_api_chunker.py ..........                                     [ 14%]
+tests\test_api_config_models.py .............                            [ 22%]
+tests\test_api_diff.py .......                                           [ 26%]
+tests\test_api_discovery.py .......                                      [ 30%]
+tests\test_api_fetcher.py ........                                       [ 35%]
+tests\test_api_index_integration.py ...........                          [ 41%]
+tests\test_api_normalizer.py ......                                      [ 45%]
+tests\test_api_record_builder.py ................                        [ 54%]
+tests\test_api_registry.py ........                                      [ 59%]
+tests\test_api_snapshot_store.py ..........                              [ 65%]
+tests\test_api_sync_manager.py .......                                   [ 69%]
+tests\test_api_validators.py ..............                              [ 77%]
+tests\test_auth.py ...                                                   [ 79%]
+tests\test_context_state.py ....                                         [ 81%]
+tests\test_doc_registry.py ....                                          [ 84%]
+tests\test_pera_vocab.py ..........                                      [ 90%]
+tests\test_session_store.py .........                                    [ 95%]
+tests\test_settings.py ........                                          [100%]
+
+============================== warnings summary ===============================
+<frozen importlib._bootstrap>:241
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+<frozen importlib._bootstrap>:241
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+<frozen importlib._bootstrap>:241
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+tests/test_auth.py::test_health_endpoint_is_public
+tests/test_auth.py::test_health_endpoint_is_public
+tests/test_auth.py::test_ready_endpoint_is_public
+tests/test_auth.py::test_auth_disabled_allows_all
+  d:\PERAAIA\fastapi_app.py:108: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    @app.on_event("startup")
+
+tests/test_auth.py::test_health_endpoint_is_public
+tests/test_auth.py::test_health_endpoint_is_public
+tests/test_auth.py::test_ready_endpoint_is_public
+tests/test_auth.py::test_auth_disabled_allows_all
+  d:\PERAAIA\venv311\Lib\site-packages\fastapi\applications.py:4599: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    return self.router.on_event(event_type)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+====================== 170 passed, 11 warnings in 3.95s =======================
+
+---STDERR---
+
+EXIT: 0
